@@ -2,7 +2,7 @@
 
 Live deployed application:
 
-👉 https://friendly-eats-mustafa-492919.uc.r.appspot.com
+👉 https://saas-dot-friendly-eats-mustafa-492919.uc.r.appspot.com/
 
 ## Purpose
 This application allows a user to upload an image from the browser.
